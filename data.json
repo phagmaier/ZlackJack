@@ -1,0 +1,7 @@
+{
+  "p1": [5, 5],
+  "decks": 2,
+  "dealer": 3,
+  "dead": [2,2,10,10],
+  "softSeventeen": true
+}
